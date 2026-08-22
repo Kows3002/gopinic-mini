@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#b82d20"/><circle cx="32" cy="32" r="23" fill="#f6bd22"/><path d="M21 23h15c7 0 9 11 1 14H27v9h-6V23zm6 5v4h8c3 0 3-4 0-4h-8z" fill="#2d1712"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#fff200"/>
+  <circle cx="32" cy="32" r="27" fill="#ed1c24"/>
+  <text x="32" y="38" text-anchor="middle" fill="#fff200" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-1">GP</text>
+</svg>

@@ -1,13 +1,13 @@
 :root {
-  --red:#a71912;
-  --red-dark:#5d110d;
-  --red-soft:#d34728;
-  --yellow:#f5bc16;
-  --yellow-light:#ffe680;
-  --yellow-pale:#fff1b3;
-  --yellow-deep:#df9410;
-  --ink:#55110d;
-  --line:rgba(93,17,13,.3);
+  --red:#ed1c24;
+  --red-dark:#8f1118;
+  --red-soft:#ed1c24;
+  --yellow:#fff200;
+  --yellow-light:#fff785;
+  --yellow-pale:#fffbc4;
+  --yellow-deep:#ffd400;
+  --ink:#7b1016;
+  --line:rgba(143,17,24,.32);
   --mono:'DM Mono',monospace;
 }
 * { box-sizing:border-box; }
@@ -83,3 +83,42 @@ footer { max-width:1320px; display:flex; justify-content:space-between; margin:a
 .admin-form input,.guest-fields input { font-size:14px; }
 .admin-trips>button strong { font-size:16px; }
 @media(max-width:720px){.topbar nav button{font-size:10px}.admin-form label{font-size:11px}.admin-form input{font-size:14px}}
+
+/* Official GoPicnic brand lockup. */
+.topbar { grid-template-columns:320px 1fr auto; min-height:86px; }
+.brand img { display:block; width:145px; height:62px; object-fit:contain; object-position:left center; }
+.company-name { padding-left:14px; border-left:2px solid var(--red); color:var(--red-dark); font:500 12px/1.55 var(--mono); letter-spacing:.3px; text-transform:uppercase; }
+@media(max-width:1100px){.topbar{grid-template-columns:220px 1fr}.company-name{display:none}}
+@media(max-width:720px){.topbar{grid-template-columns:1fr auto;min-height:72px}.brand img{width:122px;height:54px}.company-name{display:none}}
+
+/* Brand type scale: interface copy remains readable on every screen. */
+body { font-size:16px; }
+.brand { font-size:21px; }
+.topbar nav button,.status { font-size:12px; }
+.intro:before,.route-note span,.route-note small { font-size:11px; }
+.kicker,.eyebrow { font-size:12px; line-height:1.35; }
+.lede { font-size:17px; line-height:1.7; }
+.section-heading h2 { font-size:28px; }
+.seat-legend { font-size:11px; }
+.trip-copy h3 { font-size:22px; }
+.trip-copy p { font-size:14px; line-height:1.45; }
+.trip-date { font-size:11px; line-height:1.5; }
+.trip-stat strong { font-size:17px; }
+.trip-stat span { font-size:11px; line-height:1.45; }
+.arrow-button,.map-card button,.popup-link,.back-link { font-size:12px; }
+.map-label .eyebrow { font-size:10px; }
+.map-label strong { font-size:15px; }
+.map-card span,.map-card small { font-size:11px; line-height:1.45; }
+.map-footer { font-size:10px; }
+.facts span,.receipt span { font-size:11px; }
+.facts strong { font-size:17px; }
+.booking-box h2 { font-size:28px; }
+.guest-fields input,.admin-form input { font-size:15px; }
+.price-line,.passenger-control,.total-line { font-size:14px; }
+.primary-button { font-size:13px; }
+.booking-box small,.error,.success-text { font-size:11px; line-height:1.5; }
+.admin-form label { font-size:12px; }
+.admin-trips>button strong { font-size:18px; }
+.admin-trips small,.admin-trips b { font-size:11px; }
+footer { font-size:11px; line-height:1.5; }
+@media(max-width:720px){.topbar nav button{font-size:11px}.kicker,.eyebrow,.admin-form label{font-size:11px}.lede{font-size:15px}.trip-copy h3{font-size:18px}.trip-copy p{font-size:12px}.trip-date,.trip-stat span{font-size:10px}.admin-form input,.guest-fields input{font-size:16px}}
