@@ -7,6 +7,8 @@ if (process.env.MONGODB_URI?.startsWith('mongodb+srv://')) {
   dns.setServers((process.env.DNS_SERVERS || '1.1.1.1,8.8.8.8').split(',').map((server) => server.trim()))
 }
 const app = express(); app.use(cors()); app.use(express.json())
+// Backward-compatible aliases for clients configured with only the API origin.
+app.use((req,res,next)=>{if(/^\/(trips|bookings|payment)(\/|$)/.test(req.url))req.url=`/api${req.url}`;next()})
 const PORT = process.env.PORT || 4000
 const seedTrips = [
   { _id:'pondicherry', name:'Pondicherry', destination:'French Quarter + Promenade', date:'2026-08-24', departure:'6:00 AM', pickup:'Chennai', price:1499, capacity:20, bookedSeats:12, latitude:11.9416, longitude:79.8083 },

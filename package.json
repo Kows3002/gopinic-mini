@@ -1,0 +1,14 @@
+{
+  "name": "gopicnic-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22 <23"
+  },
+  "scripts": {
+    "postinstall": "npm install --prefix backend --omit=dev",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test",
+    "build:frontend": "npm --prefix frontend install && npm --prefix frontend run build"
+  }
+}

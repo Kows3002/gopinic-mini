@@ -8,6 +8,8 @@ test('trip, booking and verified demo payment flow', async (t) => {
   t.after(() => server.close())
   await new Promise((resolve) => server.once('listening', resolve))
   const base = `http://127.0.0.1:${server.address().port}/api`
+  const aliasResponse = await fetch(`http://127.0.0.1:${server.address().port}/trips`)
+  assert.equal(aliasResponse.status, 200)
   const tripsResponse = await fetch(`${base}/trips`)
   assert.equal(tripsResponse.status, 200)
   assert.ok((await tripsResponse.json()).length >= 3)

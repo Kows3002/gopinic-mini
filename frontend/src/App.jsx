@@ -4,7 +4,8 @@ import 'leaflet/dist/leaflet.css'
 import './App.css'
 import './ui-overrides.css'
 
-const API = import.meta.env.VITE_API_URL || 'http://localhost:4000/api'
+const configuredApiUrl = import.meta.env.VITE_API_URL?.replace(/\/+$/, '')
+const API = configuredApiUrl ? (configuredApiUrl.endsWith('/api') ? configuredApiUrl : `${configuredApiUrl}/api`) : 'http://localhost:4000/api'
 const fallbackTrips = [
   { _id: 'pondicherry', name: 'Pondicherry', destination: 'French Quarter + Promenade', date: '2026-08-24', departure: '6:00 AM', pickup: 'Chennai', price: 1499, capacity: 20, bookedSeats: 12, latitude: 11.9416, longitude: 79.8083 },
   { _id: 'mahabalipuram', name: 'Mahabalipuram', destination: 'Shore Temple & sea breeze', date: '2026-08-30', departure: '5:30 AM', pickup: 'Chennai', price: 999, capacity: 15, bookedSeats: 8, latitude: 12.6269, longitude: 80.1927 },
